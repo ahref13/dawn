@@ -12,30 +12,6 @@
     "tf_trunk_shows": {
       "type": "tf-trunk-shows",
       "blocks": {
-        "trunk_show_mUf8dV": {
-          "type": "trunk_show",
-          "settings": {
-            "designer": "Former Girlfriend",
-            "collection": "Collections I & II",
-            "date": "6 - 16 November",
-            "image": "shopify://shop_images/Tayler_Resized.jpg",
-            "description": "Calling all girlfriends! We will be hosting an exclusive trunk show for Canadian label Former Girlfriend.\n\nDesigned and made in Toronto, Former Girlfriend celebrates the beauty of friendship and the women who shape our lives. Blending considered silhouettes with thoughtful detailing, the collections strike the perfect balance between understated elegance and contemporary fashion.\n\nEnjoy 10% off trunk show orders.",
-            "button_url": "https://newyork.thefallbride.com/pages/appointment",
-            "button_text": "BOOK TRUNK SHOW"
-          }
-        },
-        "trunk_show_3z4H8M": {
-          "type": "trunk_show",
-          "settings": {
-            "designer": "Alex Perry",
-            "collection": "SS27",
-            "date": "20 - 29 November",
-            "image": "shopify://shop_images/B0099BSS27_LIORA_1.jpg",
-            "description": "For the 2027 season Alex Perry explores exciting new fabrications for the label, including delicate and sheer leavers lace - one of the most intricate and coveted types of lace in the world.\n\nFeaturing the designer's signature corsetry, expect sharp silhouettes tempered with soft detailing.\n\nEnjoy 10% off trunk show orders.",
-            "button_url": "https://newyork.thefallbride.com/pages/appointment",
-            "button_text": "BOOK TRUNK SHOW"
-          }
-        },
         "trunk_show_EDrWQz": {
           "type": "trunk_show",
           "settings": {
@@ -45,13 +21,11 @@
             "image": "shopify://shop_images/EmmaPilkington-JessicaBennett-previews-32_copy.jpg",
             "description": "Discover the Sloane Collection by Jessica Bennett, a considered exploration of modern bridal dressing. Defined by sculptural silhouettes, refined detailing and an effortless sense of elegance, the collection balances contemporary design with timeless romance.\n\nEnjoy 10% off trunk show orders.",
             "button_url": "https://newyork.thefallbride.com/pages/appointment",
-            "button_text": "BOOKING COMING SOON"
+            "button_text": "BOOK A FITTING"
           }
         }
       },
       "block_order": [
-        "trunk_show_mUf8dV",
-        "trunk_show_3z4H8M",
         "trunk_show_EDrWQz"
       ],
       "settings": {}
